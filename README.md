@@ -1,4 +1,4 @@
-# 🧬 MedGenAI — Autonomous Clinical Research Assistant
+# 🧬 MedGenAI — An Intelligent Multi-Agent Framework for Automated Medical Literature Analysis and Evidence-Based Clinical Research Synthesis
 
 <p align="center">
   <strong>An agentic AI system for medical literature analysis, evidence synthesis, and clinical research question answering.</strong>
